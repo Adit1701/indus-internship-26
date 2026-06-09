@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var myarr=["C","C++","Java","Python",10,20]
+        for(var i=0;i<myarr.length;i++){
+            document.write(myarr[i]+"<br>")
+        }
+        for(i in myarr){
+            document.write("Index is "+i+" value is "+myarr[i]+"<br>")
+        }
+        for(i of myarr){
+            document.write("<br>Value is "+i)
+        }
+        document.write("<br>")
+        myarr.forEach((value,index,arr)=>{
+            document.write("<br>Value is "+value)
+        })
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

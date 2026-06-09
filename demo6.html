@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function docalc(){
+            var a=myfrm.t1.value
+            var b=myfrm.t2.value
+            var choice=myfrm.txt3.value;
+            if(choice=="+"){
+                var c=parseInt(a)+parseInt(b)
+                myfrm.ans1.value="Sum is "+c
+            }
+            else if(choice=="-"){
+                var c=parseInt(a)-parseInt(b)
+                myfrm.ans1.value="Subtraction is "+c
+            }
+            else if(choice=="*"){
+                var c=parseInt(a)*parseInt(b)
+                myfrm.ans1.value="Multiplication is "+c
+            }
+            else if(choice=="/"){
+                var c=parseInt(a)/parseInt(b)
+                myfrm.ans1.value="Division is "+c
+            }
+        }     
+    </script>
+</head>
+<body>
+    <form id="myfrm">
+        No1:<input type="text" name="t1"><br>
+        No2:<input type="text" name="t2"><br>
+        Choice: <select name="txt3" value="txt3">
+            <option>+</option>
+            <option>-</option>
+            <option>*</option>
+            <option>/</option>
+                </select>
+        <input type="button" onclick="docalc()" value="Get answer">
+        <input type="text" name="ans1" readonly disabled>
+    </form>
+</body>
+</html>

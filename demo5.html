@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function sum(){
+            var a=myfrm.t1.value
+            var b=myfrm.t2.value
+            var c=parseInt(a)+parseInt(b)
+            myfrm.ans1.value="Sum is "+c
+        }
+        function sub(){
+            var a=myfrm.t1.value
+            var b=myfrm.t2.value
+            var c=parseInt(a)-parseInt(b)
+            myfrm.ans1.value="Subtraction is "+c
+        }
+        function mul(){
+            var a=myfrm.t1.value
+            var b=myfrm.t2.value
+            var c=parseInt(a)*parseInt(b)
+            myfrm.ans1.value="Multiplication is "+c
+        }
+        function div(){
+            var a=myfrm.t1.value
+            var b=myfrm.t2.value
+            var c=parseInt(a)/parseInt(b)
+            myfrm.ans1.value="Division is "+c
+        }
+        
+    </script>
+</head>
+<body>
+    <form id="myfrm">
+        No1:<input type="text" name="t1"><br>
+        No2:<input type="text" name="t2"><br>
+        <input type="button" value="sum" onclick="sum()"><br>
+        <input type="button" value="sub" onclick="sub()"><br>
+        <input type="button" value="mul" onclick="mul()"><br>
+        <input type="button" value="div" onclick="div()"><br>
+        <input type="text" name="ans1" readonly disabled>
+    </form>
+</body>
+</html>

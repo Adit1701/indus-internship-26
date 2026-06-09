@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function demo1(){
+            alert("Welcome to JS")
+        }
+        function demo2(){
+            var a=confirm("Are you sure?")
+            if(a==true){
+                alert("Record deleted")
+            }
+        }
+        function demo3(){
+            var a=prompt("Enter No1")
+            var b=prompt("Enter No2")
+            var c=parseInt(a)+parseInt(b)
+            alert("Sum is "+c)
+        }
+    </script>
+</head>
+<body>
+    <input type="button" value="Button 1" onclick="demo1()">
+    <input type="button" value="Button 2" onclick="demo2()">
+    <input type="button" value="Button 3" onclick="demo3()">
+</body>
+</html>
